@@ -1,0 +1,4 @@
+interface:
+  display_name: "用友仓储验收与交接"
+  short_description: "核对用友低代码仓储的审批、库存流水与拣货任务，整理测试证据和交接清单"
+  default_prompt: "用 $yonyou-wms 只读检查最新仓储交接，列出已验证的结果、库存风险和下一步测试。"
